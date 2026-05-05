@@ -1,0 +1,11 @@
+.git
+.env
+.venv
+runtime
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+frontend/dist
+tests
+notebooks
+.DS_Store
