@@ -1,0 +1,127 @@
+{
+  "sensor_1": {
+    "symbol": "T2",
+    "title": "Fan inlet temperature",
+    "unit": "°R"
+  },
+  "sensor_2": {
+    "symbol": "T24",
+    "title": "Low-pressure compressor outlet temperature",
+    "unit": "°R"
+  },
+  "sensor_3": {
+    "symbol": "T30",
+    "title": "High-pressure compressor outlet temperature",
+    "unit": "°R"
+  },
+  "sensor_4": {
+    "symbol": "T50",
+    "title": "Low-pressure turbine outlet temperature",
+    "unit": "°R"
+  },
+  "sensor_5": {
+    "symbol": "P2",
+    "title": "Fan inlet pressure",
+    "unit": "psia"
+  },
+  "sensor_6": {
+    "symbol": "P15",
+    "title": "Bypass duct pressure",
+    "unit": "psia"
+  },
+  "sensor_7": {
+    "symbol": "P30",
+    "title": "High-pressure compressor outlet pressure",
+    "unit": "psia"
+  },
+  "sensor_8": {
+    "symbol": "Nf",
+    "title": "Fan speed",
+    "unit": "rpm"
+  },
+  "sensor_9": {
+    "symbol": "Nc",
+    "title": "Core speed",
+    "unit": "rpm"
+  },
+  "sensor_10": {
+    "symbol": "epr",
+    "title": "Engine pressure ratio",
+    "unit": "ratio"
+  },
+  "sensor_11": {
+    "symbol": "Ps30",
+    "title": "Compressor outlet static pressure",
+    "unit": "psia"
+  },
+  "sensor_12": {
+    "symbol": "phi",
+    "title": "Fuel flow / static pressure",
+    "unit": "pps/psi"
+  },
+  "sensor_13": {
+    "symbol": "NRf",
+    "title": "Corrected fan speed",
+    "unit": "rpm"
+  },
+  "sensor_14": {
+    "symbol": "NRc",
+    "title": "Corrected core speed",
+    "unit": "rpm"
+  },
+  "sensor_15": {
+    "symbol": "BPR",
+    "title": "Bypass ratio",
+    "unit": "ratio"
+  },
+  "sensor_16": {
+    "symbol": "farB",
+    "title": "Burner fuel-air ratio",
+    "unit": "ratio"
+  },
+  "sensor_17": {
+    "symbol": "htBleed",
+    "title": "Bleed enthalpy",
+    "unit": ""
+  },
+  "sensor_18": {
+    "symbol": "Nf_dmd",
+    "title": "Demanded fan speed",
+    "unit": "rpm"
+  },
+  "sensor_19": {
+    "symbol": "PCNfR_dmd",
+    "title": "Demanded corrected fan speed",
+    "unit": "rpm"
+  },
+  "sensor_20": {
+    "symbol": "W31",
+    "title": "High-pressure turbine coolant bleed",
+    "unit": "lbm/s"
+  },
+  "sensor_21": {
+    "symbol": "W32",
+    "title": "Low-pressure turbine coolant bleed",
+    "unit": "lbm/s"
+  },
+  "temperature_c": {
+    "title": "Temperature",
+    "unit": "°C",
+    "symbol": "temperature_c"
+  },
+  "vibration_mm_s": {
+    "title": "Vibration",
+    "unit": "mm/s",
+    "symbol": "vibration_mm_s"
+  },
+  "power_kw": {
+    "title": "Electric power",
+    "unit": "kW",
+    "symbol": "power_kw"
+  },
+  "pressure_bar": {
+    "title": "Pressure",
+    "unit": "bar",
+    "symbol": "pressure_bar"
+  }
+}
