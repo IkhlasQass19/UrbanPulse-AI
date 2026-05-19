@@ -1,0 +1,10 @@
+services:
+  urbanpulse:
+    build: .
+    ports:
+      - "127.0.0.1:${URBANPULSE_PORT:-8000}:8000"
+    volumes:
+      - urbanpulse-data:/var/lib/urbanpulse
+    restart: unless-stopped
+volumes:
+  urbanpulse-data: {}
