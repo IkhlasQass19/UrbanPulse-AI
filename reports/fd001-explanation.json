@@ -1,0 +1,2719 @@
+{
+  "unit_id": "FD-081",
+  "cycle": 213.0,
+  "model_version": "up-33061d3e-20c-fc570d",
+  "global": [
+    {
+      "feature": "sensor_21_mean8",
+      "importance": 0.05515585145460111
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "importance": 0.043440478951181326
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "importance": 0.03167035181622005
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "importance": 0.03071380865382704
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "importance": 0.029877251078580358
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "importance": 0.028339645965717624
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "importance": 0.026947296568542087
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "importance": 0.026947118877600915
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "importance": 0.019828173629224614
+    },
+    {
+      "feature": "sensor_4",
+      "importance": 0.01604721286040951
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "importance": 0.014196034748926114
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "importance": 0.013552981951789559
+    },
+    {
+      "feature": "sensor_15",
+      "importance": 0.012152563252423577
+    },
+    {
+      "feature": "sensor_4_lag1",
+      "importance": 0.0120739731250184
+    },
+    {
+      "feature": "sensor_7_mean8",
+      "importance": 0.011602864630235663
+    },
+    {
+      "feature": "sensor_12",
+      "importance": 0.0107269110293389
+    },
+    {
+      "feature": "sensor_11",
+      "importance": 0.010335851664771842
+    },
+    {
+      "feature": "sensor_21_lag1",
+      "importance": 0.009107726054009717
+    },
+    {
+      "feature": "sensor_14",
+      "importance": 0.008030025952725046
+    },
+    {
+      "feature": "sensor_14_mean8",
+      "importance": 0.007943261867580636
+    },
+    {
+      "feature": "sensor_21",
+      "importance": 0.007094816171508951
+    },
+    {
+      "feature": "sensor_7",
+      "importance": 0.006850668213315574
+    },
+    {
+      "feature": "sensor_9_mean8",
+      "importance": 0.006152574445459263
+    },
+    {
+      "feature": "sensor_15_lag1",
+      "importance": 0.00603315239778467
+    },
+    {
+      "feature": "sensor_9",
+      "importance": 0.005619639769780498
+    },
+    {
+      "feature": "corr(sensor_7,sensor_11)",
+      "importance": 0.005540135142934422
+    },
+    {
+      "feature": "sensor_2",
+      "importance": 0.005405958585952021
+    },
+    {
+      "feature": "sensor_3",
+      "importance": 0.005123182295936098
+    },
+    {
+      "feature": "sensor_9_lag1",
+      "importance": 0.004430023053729367
+    },
+    {
+      "feature": "sensor_14_lag1",
+      "importance": 0.004359441324608834
+    },
+    {
+      "feature": "sensor_7_lag1",
+      "importance": 0.003501753661652609
+    },
+    {
+      "feature": "sensor_2_lag1",
+      "importance": 0.0033507257461819857
+    },
+    {
+      "feature": "sensor_8_mean8",
+      "importance": 0.002607207093332727
+    },
+    {
+      "feature": "sensor_8",
+      "importance": 0.0024083839954468227
+    },
+    {
+      "feature": "sensor_14_std8",
+      "importance": 0.002364813313410982
+    },
+    {
+      "feature": "corr(sensor_9,sensor_14)",
+      "importance": 0.002212893140110044
+    },
+    {
+      "feature": "sensor_17_lag1",
+      "importance": 0.0020324876503953443
+    },
+    {
+      "feature": "sensor_3_lag1",
+      "importance": 0.0019844665835448247
+    },
+    {
+      "feature": "sensor_9_std8",
+      "importance": 0.0019553057108674635
+    },
+    {
+      "feature": "sensor_20_lag1",
+      "importance": 0.0019087186582238812
+    },
+    {
+      "feature": "sensor_20",
+      "importance": 0.0017752670756125339
+    },
+    {
+      "feature": "corr(sensor_4,sensor_11)",
+      "importance": 0.0017709888522131647
+    },
+    {
+      "feature": "sensor_11_rate",
+      "importance": 0.0013507481435328606
+    },
+    {
+      "feature": "sensor_3_std8",
+      "importance": 0.0012905451580354445
+    },
+    {
+      "feature": "sensor_2_rate",
+      "importance": 0.0012731128933735636
+    },
+    {
+      "feature": "sensor_11_std8",
+      "importance": 0.001196622585591937
+    },
+    {
+      "feature": "sensor_17_std8",
+      "importance": 0.0011108214411104107
+    },
+    {
+      "feature": "sensor_15_std8",
+      "importance": 0.0010138647962247157
+    },
+    {
+      "feature": "sensor_13_std8",
+      "importance": 0.0009914397372261295
+    },
+    {
+      "feature": "sensor_13_mean8",
+      "importance": 0.0009420841637803631
+    },
+    {
+      "feature": "sensor_21_std8",
+      "importance": 0.0009173290657627129
+    },
+    {
+      "feature": "corr(sensor_11,sensor_12)",
+      "importance": 0.0008333373555528691
+    },
+    {
+      "feature": "sensor_7_std8",
+      "importance": 0.0007963979784819861
+    },
+    {
+      "feature": "sensor_17",
+      "importance": 0.0007706277438711242
+    },
+    {
+      "feature": "corr(sensor_8,sensor_13)",
+      "importance": 0.0007435827029023804
+    },
+    {
+      "feature": "sensor_14_rate",
+      "importance": 0.0007222875490066035
+    },
+    {
+      "feature": "sensor_4_std8",
+      "importance": 0.0007168407549266503
+    },
+    {
+      "feature": "sensor_8_lag1",
+      "importance": 0.0007107229176613598
+    },
+    {
+      "feature": "sensor_17_rate",
+      "importance": 0.0006924415380117936
+    },
+    {
+      "feature": "sensor_12_rate",
+      "importance": 0.000657562887471645
+    },
+    {
+      "feature": "sensor_13",
+      "importance": 0.0005125719348307506
+    },
+    {
+      "feature": "sensor_15_rate",
+      "importance": 0.0004972895194325806
+    },
+    {
+      "feature": "sensor_8_rate",
+      "importance": 0.0004724905403003654
+    },
+    {
+      "feature": "sensor_7_rate",
+      "importance": 0.0004562012442029025
+    },
+    {
+      "feature": "sensor_9_rate",
+      "importance": 0.0004482023457446175
+    },
+    {
+      "feature": "sensor_12_std8",
+      "importance": 0.0004064968900178815
+    },
+    {
+      "feature": "sensor_4_rate",
+      "importance": 0.00040308770291947246
+    },
+    {
+      "feature": "sensor_2_std8",
+      "importance": 0.0003775870411717092
+    },
+    {
+      "feature": "corr(sensor_4,sensor_12)",
+      "importance": 0.00031710816091258466
+    },
+    {
+      "feature": "sensor_20_rate",
+      "importance": 0.00029713846784531686
+    },
+    {
+      "feature": "sensor_13_rate",
+      "importance": 0.00027806808475982434
+    },
+    {
+      "feature": "sensor_21_rate",
+      "importance": 0.00022649140156540704
+    },
+    {
+      "feature": "sensor_20_std8",
+      "importance": 0.00018462068178968846
+    },
+    {
+      "feature": "sensor_8_std8",
+      "importance": 0.0001748702575549445
+    },
+    {
+      "feature": "sensor_3_rate",
+      "importance": 0.00015426575523630283
+    },
+    {
+      "feature": "sensor_13_lag1",
+      "importance": 0.00010393539550644406
+    },
+    {
+      "feature": "sensor_6_std8",
+      "importance": 0.0
+    },
+    {
+      "feature": "sensor_6",
+      "importance": 0.0
+    },
+    {
+      "feature": "sensor_6_lag1",
+      "importance": 0.0
+    },
+    {
+      "feature": "sensor_6_mean8",
+      "importance": 0.0
+    },
+    {
+      "feature": "sensor_6_rate",
+      "importance": 0.0
+    }
+  ],
+  "summary": [
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.407299999236688,
+      "contribution": -0.05563497119934675
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.384724997730178,
+      "contribution": -0.05653336070516905
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.26519999955874,
+      "contribution": -0.059376998569353356
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.26314999932777,
+      "contribution": -0.06216828535038418
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.176500001749393,
+      "contribution": 0.05366992025997508
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.377824999717994,
+      "contribution": -0.058414721838100245
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.27593750003399,
+      "contribution": -0.05859378845610446
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.340987500061093,
+      "contribution": -0.05471268347633959
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.20262499812543,
+      "contribution": 0.0006117809919304444
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.368074999137967,
+      "contribution": -0.05609449502988192
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.33079999986384,
+      "contribution": -0.05655222323810235
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.29516250016931,
+      "contribution": -0.0570735745270207
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.32964999960465,
+      "contribution": -0.05739296292946747
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.31291250020326,
+      "contribution": -0.05714407000733828
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.391087496718765,
+      "contribution": -0.055364427225323365
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.35498749844115,
+      "contribution": -0.05890263530085309
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.303885714329137,
+      "contribution": -0.05657569972797866
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.277087500293177,
+      "contribution": -0.05814048567383362
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.291225000071336,
+      "contribution": -0.05843646590633057
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.29240000018212,
+      "contribution": -0.05844639541669179
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.10642499523684,
+      "contribution": 0.059985667135708215
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.436237499731778,
+      "contribution": -0.057593660474161215
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.354362499494105,
+      "contribution": -0.06117273927346407
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.109812496828283,
+      "contribution": 0.058623253158533326
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.3239624992663,
+      "contribution": -0.05600667533176702
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.25963749936409,
+      "contribution": -0.060376292964366085
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.38449999995157,
+      "contribution": -0.05941600086376218
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.31716250066049,
+      "contribution": -0.057650134036900884
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.259012500417043,
+      "contribution": -0.057738888953016564
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.163899998601522,
+      "contribution": 0.033455105762265326
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.3624875035204,
+      "contribution": -0.055819299141920305
+    },
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.06292499482929,
+      "contribution": 0.05730958362184562
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.23999999761581,
+      "contribution": -0.03970769054393112
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.31499999314546,
+      "contribution": -0.04152928165735706
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.59375,
+      "contribution": -0.04744301435691068
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.4874999992922,
+      "contribution": -0.04034708465050566
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.83999999940396,
+      "contribution": 0.0332163169613306
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.29125000864267,
+      "contribution": -0.04081492927183418
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.5725000012666,
+      "contribution": -0.04142258774343112
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.42999999567866,
+      "contribution": -0.04392288729521563
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.8024999922514,
+      "contribution": 0.00547383712162566
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.264999996125695,
+      "contribution": -0.03957634865557434
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.369999999254944,
+      "contribution": -0.04061023227186072
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.53375000005588,
+      "contribution": -0.04223697324034522
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.41249999672174,
+      "contribution": -0.04265196673278092
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.47749999988824,
+      "contribution": -0.042570620831560206
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.14499998450279,
+      "contribution": -0.04019916782928234
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.36375000432133,
+      "contribution": -0.04101531438667418
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.42285714298487,
+      "contribution": -0.04054066090365451
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.53500000115484,
+      "contribution": -0.04048174510501543
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.41875000104308,
+      "contribution": -0.04003951881195281
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.53875000093132,
+      "contribution": -0.041386484983777776
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 48.02874999284745,
+      "contribution": 0.07136806150763342
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.184999982118605,
+      "contribution": -0.042462809866908924
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.378750003427264,
+      "contribution": -0.039459444418081066
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 48.10375000715257,
+      "contribution": 0.07683052314304711
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.42999999567866,
+      "contribution": -0.03930996888257106
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.636249997466805,
+      "contribution": -0.04397156176704805
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.241249992847436,
+      "contribution": -0.03983847731331442
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.36375000432133,
+      "contribution": -0.04035797544647027
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.59750000447035,
+      "contribution": -0.043265100786735754
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.94999999284745,
+      "contribution": 0.05705894460358394
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 47.34125000566244,
+      "contribution": -0.039322975772369366
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 48.18999997854234,
+      "contribution": 0.07166281957541899
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.4080999991443,
+      "contribution": -0.02641738663648558
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.42522499997765,
+      "contribution": -0.03167474836400295
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.458675000067428,
+      "contribution": -0.03587880697766426
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.454712499465794,
+      "contribution": -0.030844581320459166
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.478974999063464,
+      "contribution": -0.014502340553368766
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.400799999250099,
+      "contribution": -0.03699699452022235
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.447749999735692,
+      "contribution": -0.03206340026810254
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.422200000105985,
+      "contribution": -0.030549260140006314
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.470124999969082,
+      "contribution": -0.06948377963107154
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.413450000283495,
+      "contribution": -0.029849087791025915
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.41985000056252,
+      "contribution": -0.029120985190987225
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.43883750001695,
+      "contribution": -0.03486889846637338
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.430349999979418,
+      "contribution": -0.03392430228974233
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.434837500150968,
+      "contribution": -0.029739231243738957
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.393350002298504,
+      "contribution": -0.030716903295370006
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.414174999630823,
+      "contribution": -0.030959882869590397
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.436471428589174,
+      "contribution": -0.031867522887401654
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.440274999882048,
+      "contribution": -0.02872334425357704
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.43017499971157,
+      "contribution": -0.02945478286032531
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.433462499985007,
+      "contribution": -0.03236637642841941
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.507500000779332,
+      "contribution": 0.03590159440502434
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.415237500375882,
+      "contribution": -0.03621121804800959
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.418312500500306,
+      "contribution": -0.03178131197855934
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.520124998602274,
+      "contribution": 0.0276731716218755
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.430187500083168,
+      "contribution": -0.03097952485480014
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.467425001123548,
+      "contribution": -0.03200514620362395
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.39829999894835,
+      "contribution": -0.030561060205217757
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.424575000392645,
+      "contribution": -0.030113211304817623
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.449062500510925,
+      "contribution": -0.0361860830594971
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.489224997833373,
+      "contribution": 0.012186422151020003
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.412062499745936,
+      "contribution": -0.031540417124240924
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.510662499804052,
+      "contribution": 0.02830948117442
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.3800000075065,
+      "contribution": -0.02848095779375732
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.2337499858812,
+      "contribution": -0.029910900628284873
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.6675000000932,
+      "contribution": -0.03550997367325901
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.4462500036136,
+      "contribution": -0.03144893009320268
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 643.1825000210853,
+      "contribution": 0.019342102923384705
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.238750005141,
+      "contribution": -0.029663860299286793
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.7900000008941,
+      "contribution": -0.028683528541741766
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.5587499972993,
+      "contribution": -0.03177037385224539
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 643.0937500011177,
+      "contribution": -0.0461802306748051
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.3537500084565,
+      "contribution": -0.031122901966022045
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.332500012964,
+      "contribution": -0.03041472548621127
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.6387500002458,
+      "contribution": -0.030170889175893167
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.5512499998138,
+      "contribution": -0.029551693251760963
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.5862500011642,
+      "contribution": -0.02964341455011382
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.1587500110269,
+      "contribution": -0.030120708859459097
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.3124999987335,
+      "contribution": -0.03072714989136022
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.4828571383097,
+      "contribution": -0.028674715361366208
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.6662499992038,
+      "contribution": -0.03148202047236378
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.4974999968988,
+      "contribution": -0.029190058733001678
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.5424999975135,
+      "contribution": -0.029318242631486385
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 643.3474999971689,
+      "contribution": 0.030815956102140975
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.1887500009686,
+      "contribution": -0.029181001788648814
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.5999999991712,
+      "contribution": -0.029688660042606875
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 643.5999999805541,
+      "contribution": 0.04082760823321193
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.5387499987708,
+      "contribution": -0.030236401578690508
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.7674999927358,
+      "contribution": -0.0302315544962279
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.2025000146778,
+      "contribution": -0.0291379454522574
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.4450000066497,
+      "contribution": -0.03014231671842509
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.9287499936298,
+      "contribution": -0.02969612171965241
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 643.2412499883027,
+      "contribution": 0.015747420320715456
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 642.2562499940396,
+      "contribution": -0.032953783512018595
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 643.657499997914,
+      "contribution": 0.042775728098863125
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1395.4800004227457,
+      "contribution": -0.026921160655059687
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1399.409999688193,
+      "contribution": -0.02779400842429518
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1411.90124994006,
+      "contribution": -0.04243824723166708
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1408.984999998072,
+      "contribution": -0.030003164565251716
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1421.6650002416968,
+      "contribution": 0.03497297564579567
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1399.1950002667304,
+      "contribution": -0.027268141892441696
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1408.1887499980464,
+      "contribution": -0.02914205772591384
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1402.3462500178812,
+      "contribution": -0.026448170120615268
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1414.0862498529254,
+      "contribution": -0.033862390901845146
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1398.2462503086772,
+      "contribution": -0.026862209584969664
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1401.306250170916,
+      "contribution": -0.029179189867547126
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1408.027500002242,
+      "contribution": -0.026866486335292893
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1407.0349999724979,
+      "contribution": -0.028051405778771573
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1407.0437499907425,
+      "contribution": -0.032324823263056565
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1396.1599996976552,
+      "contribution": -0.027494830031793704
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1404.9562501025944,
+      "contribution": -0.029443155261670333
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1406.3057142539135,
+      "contribution": -0.02694216094957811
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1409.1662500299979,
+      "contribution": -0.03032641879415356
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1404.2824998696892,
+      "contribution": -0.027465746003383907
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1410.938749964498,
+      "contribution": -0.0269958143048133
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1425.361250459552,
+      "contribution": 0.035512477588959854
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1397.3762502804395,
+      "contribution": -0.026694187658545265
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1403.296250034347,
+      "contribution": -0.026890634245430832
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1429.4112497073413,
+      "contribution": 0.03861030573569359
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1405.0162500937654,
+      "contribution": -0.027699997977373533
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1413.85999990575,
+      "contribution": -0.03139031941367052
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1400.3624998214839,
+      "contribution": -0.027337935919233936
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1401.7100002872942,
+      "contribution": -0.02865366027188841
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1409.9762499889357,
+      "contribution": -0.027908655071792007
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1422.4849998085201,
+      "contribution": 0.03277936741865968
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1402.2675000880656,
+      "contribution": -0.026655505465404333
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1429.997499601543,
+      "contribution": 0.03513643041000343
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.239999995827674,
+      "contribution": -0.028915980106281432
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.30999999165535,
+      "contribution": -0.02755325592206919
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.550000000819566,
+      "contribution": -0.028597471950188802
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.52,
+      "contribution": -0.028241856904559444
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.940000016689304,
+      "contribution": 0.034947969767786496
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.20999999761582,
+      "contribution": -0.026608556105074305
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.58000000163913,
+      "contribution": -0.02914068996699613
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.24999999523163,
+      "contribution": -0.026067286787726216
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.82000000298024,
+      "contribution": -0.0008641733844409566
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.32999999046326,
+      "contribution": -0.02522393428894562
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.4099999961257,
+      "contribution": -0.026470375284623354
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.34999999970198,
+      "contribution": -0.027397983209711294
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.52,
+      "contribution": -0.02681038466772577
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.48999999918044,
+      "contribution": -0.026520788237327227
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.239999995827674,
+      "contribution": -0.02682910398440314
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.34999999970198,
+      "contribution": -0.0271645549084238
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.28999999284744,
+      "contribution": -0.02557901775223247
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.52,
+      "contribution": -0.02865330588109081
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.42999999493361,
+      "contribution": -0.02714895829869147
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.63000000387431,
+      "contribution": -0.026371674268569095
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 48.000000013113024,
+      "contribution": 0.05254132478004705
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.07999998450279,
+      "contribution": -0.0233010091580323
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.35999999910593,
+      "contribution": -0.02603197746440225
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 48.240000040531164,
+      "contribution": 0.0455111003857703
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.36999999850989,
+      "contribution": -0.026700600337778782
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.58000000163913,
+      "contribution": -0.03088925333344262
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.24999999523163,
+      "contribution": -0.025978619137099996
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.26999999403954,
+      "contribution": -0.027062306950848193
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.44999999895692,
+      "contribution": -0.02549057234404948
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.929999996423724,
+      "contribution": 0.025918041747010914
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.2999999922514,
+      "contribution": -0.024436991510562608
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 48.48000002622605,
+      "contribution": 0.047899552077052474
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 389.99999998509884,
+      "contribution": -0.023866511756728194
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 391.74999997764826,
+      "contribution": -0.025121469729890673
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 394.0000000372529,
+      "contribution": -0.02875118324170991
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.1250000046566,
+      "contribution": -0.026556056123321965
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 394.625,
+      "contribution": 0.00931839138615319
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.2499999962747,
+      "contribution": -0.02591084897742192
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.7500000037253,
+      "contribution": -0.026093883050800265
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.1250000046566,
+      "contribution": -0.024331534227906168
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.8750000447035,
+      "contribution": -0.07764570348787962
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.1249999552965,
+      "contribution": -0.025814297574633212
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.37499998882413,
+      "contribution": -0.026255471061164156
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.1250000046566,
+      "contribution": -0.027332990685767923
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.37499998882413,
+      "contribution": -0.025739360288175677
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.2500000093132,
+      "contribution": -0.026561395019025772
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 391.24999991059303,
+      "contribution": -0.025820469171241443
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.2499999962747,
+      "contribution": -0.02686818937223998
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.42857145145535,
+      "contribution": -0.03058211443285004
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.7500000037253,
+      "contribution": -0.025513502501532753
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.7500000037253,
+      "contribution": -0.026908956407841467
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.2500000093132,
+      "contribution": -0.028634304449056187
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 395.62499994039536,
+      "contribution": 0.020964466537869337
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 391.74999997764826,
+      "contribution": -0.028329603204131238
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.7499999906868,
+      "contribution": -0.025290997947344428
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 395.5000000447035,
+      "contribution": 0.021453060082372265
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.7499999906868,
+      "contribution": -0.025131568680623568
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.8750000447035,
+      "contribution": -0.028354764525773627
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 391.74999997764826,
+      "contribution": -0.025987704765921143
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.37499998882413,
+      "contribution": -0.026650607222168006
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 393.62500001117587,
+      "contribution": -0.02791815652580504
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 395.3749999552965,
+      "contribution": 0.02111927179771049
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 392.2499999962747,
+      "contribution": -0.02620867765833201
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 395.62499994039536,
+      "contribution": 0.0212779782999549
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1589.4899999987333,
+      "contribution": -0.0316611233222256
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1586.7200000089406,
+      "contribution": -0.03252996441053182
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1595.4662498289345,
+      "contribution": 0.005746114953910749
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1591.8412500584125,
+      "contribution": -0.028112886343471862
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1596.4975002562999,
+      "contribution": 0.0005977423885558641
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1584.2537499004602,
+      "contribution": -0.027550689214463846
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1590.22000001356,
+      "contribution": -0.02828829920647308
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1589.056249976307,
+      "contribution": -0.031495823312041864
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1596.198750076294,
+      "contribution": 0.0035675491487905183
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1583.605000052452,
+      "contribution": -0.028154097105157757
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1583.2062502753733,
+      "contribution": -0.027622900038171666
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1589.6812499963864,
+      "contribution": -0.027354109815370717
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1588.666250002235,
+      "contribution": -0.027682757197520308
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1588.270000053346,
+      "contribution": -0.03087115889390755
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1583.5062497854233,
+      "contribution": -0.02747948721829034
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1589.1049999955296,
+      "contribution": -0.027372595432027743
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1588.042857223153,
+      "contribution": -0.027900070058117413
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1589.8087499997357,
+      "contribution": -0.02917293379922583
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1586.0900001752375,
+      "contribution": -0.027598989863294416
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1590.008749997653,
+      "contribution": -0.02784457898067513
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1596.391249696016,
+      "contribution": -0.027007120136524836
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1582.7775000441075,
+      "contribution": -0.028096822064349262
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1587.0962499845027,
+      "contribution": -0.028295595091439908
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1599.8075002896785,
+      "contribution": 0.03452835324755537
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1589.1387500122933,
+      "contribution": -0.027835428964066086
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1591.5687500062584,
+      "contribution": -0.02995276088770338
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1584.8687498664856,
+      "contribution": -0.027535393913624195
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1591.6850000590084,
+      "contribution": -0.031593437385912485
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1591.0337500233948,
+      "contribution": -0.028379775469286914
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1599.601250132322,
+      "contribution": 0.03839772440736471
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1587.5924999797344,
+      "contribution": -0.027883854258200842
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1603.0212494349478,
+      "contribution": 0.034197667554977405
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.9699999949336,
+      "contribution": -0.01706026832488799
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.90999999850988,
+      "contribution": -0.02059954339935622
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.76250000149012,
+      "contribution": -0.026884864596343316
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.865000001192094,
+      "contribution": -0.019482108908174357
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.606249990463255,
+      "contribution": 0.018460515219211267
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 39.003749995827675,
+      "contribution": -0.018234395469176608
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.78624999716878,
+      "contribution": -0.024221524880961867
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.942500002384186,
+      "contribution": -0.017536893827853756
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.612499998807905,
+      "contribution": 0.01765027276076603
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.92999999731779,
+      "contribution": -0.01983734952572353
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.87875000037253,
+      "contribution": -0.0186008774043844
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.78000000044703,
+      "contribution": -0.020931079270510196
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.87625000052154,
+      "contribution": -0.021302113068699932
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.84500000020489,
+      "contribution": -0.021500394981188633
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 39.063749992251395,
+      "contribution": -0.019460911666025052
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.95874999850989,
+      "contribution": -0.020989111805484382
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.83428571422119,
+      "contribution": -0.01885360905861583
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.82749999979511,
+      "contribution": -0.018379956617828444
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.85750000018626,
+      "contribution": -0.019266478160469364
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.76000000163913,
+      "contribution": -0.025593016406732175
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.51499999880791,
+      "contribution": 0.016201261061835517
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 39.04249999642372,
+      "contribution": -0.019596612619672844
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.91499999821186,
+      "contribution": -0.019223395445191773
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.53000000953674,
+      "contribution": 0.01710438275597559
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.88749999985099,
+      "contribution": -0.018995359272095492
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.745000002533196,
+      "contribution": -0.023374579906722488
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.9662500038743,
+      "contribution": -0.020091423700507496
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.88250000014901,
+      "contribution": -0.01894944915266693
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.79999999925494,
+      "contribution": -0.018765768693218037
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.611250001788136,
+      "contribution": 0.018584023502614167
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.89749999925494,
+      "contribution": -0.01965648951888166
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.50499999940395,
+      "contribution": 0.019113525153412428
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1395.4799994277953,
+      "contribution": -0.014857085783117018
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1395.8800006914137,
+      "contribution": -0.01459690208901417
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1411.740000116229,
+      "contribution": -0.014695436347379305
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1406.2500000250338,
+      "contribution": -0.013727359928413608
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1422.2000004529955,
+      "contribution": 0.010657288334078531
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1397.1099999046323,
+      "contribution": -0.01461280530389272
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1403.0499999797344,
+      "contribution": -0.014233530177458185
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1399.4300000452993,
+      "contribution": -0.01405707183804726
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1423.12000048399,
+      "contribution": 0.01563406246202175
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1399.4500001084803,
+      "contribution": -0.013376453173792267
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1401.719999731779,
+      "contribution": -0.015480067867655423
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1406.7900000236928,
+      "contribution": -0.015218115810382052
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1404.4500000894068,
+      "contribution": -0.01445584966759935
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1411.019999998212,
+      "contribution": -0.015767936838764145
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1392.1399996590612,
+      "contribution": -0.01373088407007653
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1398.920000231266,
+      "contribution": -0.01581909930382723
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1409.46000001207,
+      "contribution": -0.013978777153735187
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1410.8999999785424,
+      "contribution": -0.014026479736268804
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1397.6900002992152,
+      "contribution": -0.014703505429254317
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1412.6799998509885,
+      "contribution": -0.014478835927332002
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1430.1199995946886,
+      "contribution": 0.024960731936494333
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1397.3000001454352,
+      "contribution": -0.015718779374578603
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1402.2700000315904,
+      "contribution": -0.014047128242808187
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1428.6700004053118,
+      "contribution": 0.021356157643753638
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1414.18999994874,
+      "contribution": -0.013900397044031067
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1410.480000089407,
+      "contribution": -0.014492671937530354
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1399.360000183582,
+      "contribution": -0.014347220416128122
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1400.1700002264975,
+      "contribution": -0.013329012410576203
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1409.1999999994039,
+      "contribution": -0.014200713109330049
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1411.610000064969,
+      "contribution": -0.04121033555351858
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1401.1800001823901,
+      "contribution": -0.01429755414807445
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1436.5400004673008,
+      "contribution": 0.023542562474170827
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 522.1900000071525,
+      "contribution": -0.012169878356577412
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 522.529999961853,
+      "contribution": -0.012659646162657261
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.1000000011921,
+      "contribution": -0.015821565310858744
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.5099999991804,
+      "contribution": -0.012966299243824909
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 520.8200000178814,
+      "contribution": -0.023252978136257207
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 522.0800000011922,
+      "contribution": -0.01328801824975015
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.2299999976159,
+      "contribution": -0.013438274946352444
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.3499999988079,
+      "contribution": -0.013023177031311403
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.0200000101328,
+      "contribution": -0.02627655477846258
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 522.150000026226,
+      "contribution": -0.012212585553014145
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.7700000029803,
+      "contribution": -0.013203245234197405
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.2599999979138,
+      "contribution": -0.012818548640801208
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.6899999973178,
+      "contribution": -0.013199931627997184
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.7700000029803,
+      "contribution": -0.013822683694771631
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 522.4599999952317,
+      "contribution": -0.012815150447939199
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 522.300000013113,
+      "contribution": -0.012931225493484653
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.7899999934435,
+      "contribution": -0.012139717174066207
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.31999999851,
+      "contribution": -0.013112798949695104
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.6800000020862,
+      "contribution": -0.014724847248123242
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.2299999976159,
+      "contribution": -0.0118745278724073
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 519.1699999284745,
+      "contribution": 0.01998581173593912
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 522.4799999856949,
+      "contribution": -0.012292957458260666
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.4600000002049,
+      "contribution": -0.012784024362156757
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 519.1899999189377,
+      "contribution": 0.020023035470615992
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.5600000008941,
+      "contribution": -0.0133207446644975
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 520.909999974966,
+      "contribution": -0.008334409294463864
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.9899999856949,
+      "contribution": -0.012879418829014711
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 522.0099999761582,
+      "contribution": -0.013266589154481654
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 520.9899999952316,
+      "contribution": -0.008886851600116858
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 520.3199999642372,
+      "contribution": 0.013884179329941619
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 521.9799999904633,
+      "contribution": -0.012803662584354584
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 519.6900000309944,
+      "contribution": 0.020059773329242973
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 522.190000011921,
+      "contribution": -0.009590487237180756
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 522.2600000149013,
+      "contribution": -0.009788297236526966
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.206250000596,
+      "contribution": -0.01625501719980336
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.4437500005215,
+      "contribution": -0.010850663784293313
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 520.3962499809264,
+      "contribution": 0.02224924473423404
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 522.0337499821187,
+      "contribution": -0.011040223993223068
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.2387499964237,
+      "contribution": -0.011760713466846609
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.7699999940396,
+      "contribution": -0.010055464594486611
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 520.7175000214576,
+      "contribution": -0.01296130516383475
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 522.1862499904634,
+      "contribution": -0.010641722921217768
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.9699999803306,
+      "contribution": -0.010199128588565384
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.3524999947846,
+      "contribution": -0.01025883133131783
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.6700000008941,
+      "contribution": -0.010214410845163278
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.3249999973178,
+      "contribution": -0.011289138128327852
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 522.4562499797346,
+      "contribution": -0.01075510852574493
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 522.0649999880792,
+      "contribution": -0.010620475197936173
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.6942857146264,
+      "contribution": -0.010040240211599051
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.3587499959767,
+      "contribution": -0.010796845625843939
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.5687499984355,
+      "contribution": -0.010802188022789207
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.1362499976158,
+      "contribution": -0.010324438580136607
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 519.7612500464915,
+      "contribution": 0.03208130308890573
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 522.5350000154974,
+      "contribution": -0.011144904854596753
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.6562499956788,
+      "contribution": -0.01094551163641806
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 519.5825000953672,
+      "contribution": 0.028957592280433903
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.8962500077487,
+      "contribution": -0.009941200931290393
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 520.9925000220537,
+      "contribution": -0.011596917887418602
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 522.1650000071527,
+      "contribution": -0.010017324674972813
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.8837500053645,
+      "contribution": -0.011575211438620567
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.0499999967217,
+      "contribution": -0.010634660336881934
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 520.3787500190733,
+      "contribution": 0.02725782413520037
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 521.8075000011921,
+      "contribution": -0.010229943299311246
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 519.6137499976156,
+      "contribution": 0.028819082504143972
+    }
+  ],
+  "interactions": [
+    {
+      "first": "sensor_4_mean8",
+      "second": "sensor_21_mean8",
+      "strength": 0.008971317633650071
+    },
+    {
+      "first": "sensor_11_lag1",
+      "second": "sensor_2_mean8",
+      "strength": 0.006362020006061153
+    },
+    {
+      "first": "sensor_11_mean8",
+      "second": "sensor_15_mean8",
+      "strength": 0.006045040221453975
+    },
+    {
+      "first": "sensor_2_mean8",
+      "second": "sensor_21_mean8",
+      "strength": 0.0055819288932630285
+    },
+    {
+      "first": "sensor_12_mean8",
+      "second": "sensor_21_mean8",
+      "strength": 0.005342891662489885
+    },
+    {
+      "first": "sensor_11_lag1",
+      "second": "sensor_17_mean8",
+      "strength": 0.005021470379991253
+    },
+    {
+      "first": "sensor_17_mean8",
+      "second": "sensor_21_mean8",
+      "strength": 0.004822244401744235
+    },
+    {
+      "first": "sensor_15_mean8",
+      "second": "sensor_21_mean8",
+      "strength": 0.004705952715554523
+    },
+    {
+      "first": "sensor_11_mean8",
+      "second": "sensor_17_mean8",
+      "strength": 0.003874332358169234
+    },
+    {
+      "first": "sensor_15_mean8",
+      "second": "sensor_17_mean8",
+      "strength": 0.003848776336199943
+    }
+  ],
+  "sample_count": 32,
+  "scale": "raw probability",
+  "model": "Random Forest",
+  "base_value": 0.4999999999999997,
+  "output_value": 0.9961366230136806,
+  "local": [
+    {
+      "feature": "sensor_21_mean8",
+      "value": 23.128249999424067,
+      "contribution": 0.0718985061770144
+    },
+    {
+      "feature": "sensor_11_mean8",
+      "value": 48.001249985098845,
+      "contribution": 0.06579212072106787
+    },
+    {
+      "feature": "sensor_2_mean8",
+      "value": 643.3987500140072,
+      "contribution": 0.04127453846169142
+    },
+    {
+      "feature": "sensor_4_mean8",
+      "value": 1426.0300004588069,
+      "contribution": 0.03972850471224111
+    },
+    {
+      "feature": "sensor_3_mean8",
+      "value": 1600.1512500727174,
+      "contribution": 0.039643214594857604
+    },
+    {
+      "feature": "sensor_11_lag1",
+      "value": 47.98000001430512,
+      "contribution": 0.03886009540802939
+    },
+    {
+      "feature": "sensor_4",
+      "value": 1427.830000627041,
+      "contribution": 0.028404691599477287
+    },
+    {
+      "feature": "sensor_15_mean8",
+      "value": 8.507837502177061,
+      "contribution": 0.028156998509877847
+    },
+    {
+      "feature": "sensor_12_mean8",
+      "value": 519.8100000143049,
+      "contribution": 0.02471391768418176
+    },
+    {
+      "feature": "sensor_12_lag1",
+      "value": 519.3800000619888,
+      "contribution": 0.024499998258541184
+    },
+    {
+      "feature": "sensor_7_mean8",
+      "value": 551.5037499879303,
+      "contribution": 0.023806171947838954
+    },
+    {
+      "feature": "sensor_17_mean8",
+      "value": 395.5000000447035,
+      "contribution": 0.019627615077519586
+    },
+    {
+      "feature": "sensor_20_mean8",
+      "value": 38.478749992251394,
+      "contribution": 0.017367093973578135
+    },
+    {
+      "feature": "sensor_12",
+      "value": 519.670000035763,
+      "contribution": 0.013592393862973782
+    },
+    {
+      "feature": "sensor_11",
+      "value": 48.10999998092652,
+      "contribution": 0.01338309837943046
+    },
+    {
+      "feature": "sensor_7",
+      "value": 551.5300000417232,
+      "contribution": 0.01066312909250879
+    },
+    {
+      "feature": "sensor_8_mean8",
+      "value": 2388.204999998063,
+      "contribution": 0.010277394369369863
+    },
+    {
+      "feature": "sensor_15",
+      "value": 8.498700002479554,
+      "contribution": 0.008899884543893432
+    },
+    {
+      "feature": "sensor_15_std8",
+      "value": 0.009833025933054193,
+      "contribution": -0.007255135861556958
+    },
+    {
+      "feature": "sensor_21_lag1",
+      "value": 23.043500004595522,
+      "contribution": 0.006839760260212127
+    },
+    {
+      "feature": "sensor_14_mean8",
+      "value": 8150.619999776855,
+      "contribution": -0.006809567680840139
+    },
+    {
+      "feature": "sensor_2",
+      "value": 643.4899999904632,
+      "contribution": 0.005334211383585323
+    },
+    {
+      "feature": "sensor_9",
+      "value": 9075.260000368356,
+      "contribution": -0.00430884925019426
+    },
+    {
+      "feature": "sensor_21",
+      "value": 23.153700000590085,
+      "contribution": 0.0038489695345800823
+    },
+    {
+      "feature": "sensor_14",
+      "value": 8148.3699999788405,
+      "contribution": -0.0037413479907149787
+    },
+    {
+      "feature": "corr(sensor_8,sensor_13)",
+      "value": -0.5263274087012408,
+      "contribution": -0.003380710219428987
+    },
+    {
+      "feature": "sensor_14_lag1",
+      "value": 8152.089999883175,
+      "contribution": -0.002950472985213395
+    },
+    {
+      "feature": "sensor_7_lag1",
+      "value": 551.1899999916552,
+      "contribution": 0.0028536398475241527
+    },
+    {
+      "feature": "sensor_9_std8",
+      "value": 3.325670424287742,
+      "contribution": -0.002756564500629743
+    },
+    {
+      "feature": "corr(sensor_4,sensor_11)",
+      "value": 0.16236142661485947,
+      "contribution": -0.0027099285729781583
+    },
+    {
+      "feature": "sensor_11_rate",
+      "value": 0.1300000023841891,
+      "contribution": -0.002130837162296474
+    },
+    {
+      "feature": "sensor_3",
+      "value": 1598.3500000560286,
+      "contribution": -0.002096818407300537
+    },
+    {
+      "feature": "sensor_14_std8",
+      "value": 3.205062958975593,
+      "contribution": -0.002027687876676821
+    },
+    {
+      "feature": "sensor_4_lag1",
+      "value": 1430.8500000822548,
+      "contribution": 0.0019337587971906037
+    },
+    {
+      "feature": "corr(sensor_7,sensor_11)",
+      "value": -0.26701852418272376,
+      "contribution": 0.0017189018364506571
+    },
+    {
+      "feature": "sensor_9_lag1",
+      "value": 9075.149999893903,
+      "contribution": -0.0015534932545586601
+    },
+    {
+      "feature": "sensor_3_lag1",
+      "value": 1600.0999998509885,
+      "contribution": 0.0014472005361339897
+    },
+    {
+      "feature": "sensor_20",
+      "value": 38.46000000953675,
+      "contribution": 0.0014218565819282584
+    },
+    {
+      "feature": "sensor_15_lag1",
+      "value": 8.513700001406667,
+      "contribution": 0.0013877873527719095
+    },
+    {
+      "feature": "sensor_21_rate",
+      "value": 0.11020000100732152,
+      "contribution": -0.0013375335813122777
+    },
+    {
+      "feature": "sensor_2_std8",
+      "value": 0.19044590307939696,
+      "contribution": -0.0012478441936802542
+    },
+    {
+      "feature": "sensor_9_mean8",
+      "value": 9077.823749172388,
+      "contribution": -0.0012153909142195744
+    },
+    {
+      "feature": "corr(sensor_9,sensor_14)",
+      "value": 0.6723347441501423,
+      "contribution": -0.0010805959173565793
+    },
+    {
+      "feature": "corr(sensor_4,sensor_12)",
+      "value": -0.6468352770423557,
+      "contribution": -0.0009848783123778068
+    },
+    {
+      "feature": "sensor_4_rate",
+      "value": -3.0200000762940165,
+      "contribution": -0.0007930864577316202
+    },
+    {
+      "feature": "sensor_14_rate",
+      "value": -3.720000066757725,
+      "contribution": -0.0006882371695417684
+    },
+    {
+      "feature": "sensor_17_rate",
+      "value": 1.0,
+      "contribution": -0.0006667085760338409
+    },
+    {
+      "feature": "sensor_17_lag1",
+      "value": 396.0,
+      "contribution": 0.0005971809822806031
+    },
+    {
+      "feature": "sensor_15_rate",
+      "value": -0.015000000348685805,
+      "contribution": -0.0005844540609767729
+    },
+    {
+      "feature": "sensor_12_rate",
+      "value": 0.2899999880790425,
+      "contribution": 0.0005320708619901383
+    },
+    {
+      "feature": "sensor_20_lag1",
+      "value": 38.35000000000001,
+      "contribution": -0.0005132221930166194
+    },
+    {
+      "feature": "sensor_2_rate",
+      "value": 0.12999999672175594,
+      "contribution": -0.0004560405024431598
+    },
+    {
+      "feature": "corr(sensor_11,sensor_12)",
+      "value": -0.1728082040679082,
+      "contribution": -0.00039977160446618483
+    },
+    {
+      "feature": "sensor_21_std8",
+      "value": 0.06095368279401083,
+      "contribution": -0.0003995111291296084
+    },
+    {
+      "feature": "sensor_13",
+      "value": 2388.2199999976156,
+      "contribution": 0.00033515141411802704
+    },
+    {
+      "feature": "sensor_4_std8",
+      "value": 3.150800351140641,
+      "contribution": -0.0003302304136512418
+    },
+    {
+      "feature": "sensor_20_std8",
+      "value": 0.09234059633762434,
+      "contribution": -0.0003029358943373374
+    },
+    {
+      "feature": "sensor_8_lag1",
+      "value": 2388.1999999988075,
+      "contribution": -0.00026423100426213516
+    },
+    {
+      "feature": "sensor_17_std8",
+      "value": 0.9258200999799405,
+      "contribution": 0.00025263281576621893
+    },
+    {
+      "feature": "sensor_13_rate",
+      "value": -0.02000000059602826,
+      "contribution": -0.00024107214856998693
+    },
+    {
+      "feature": "sensor_13_std8",
+      "value": 0.03585685821733753,
+      "contribution": -0.00023863771217772254
+    },
+    {
+      "feature": "sensor_20_rate",
+      "value": 0.10999999940395636,
+      "contribution": -0.00021521267607112557
+    },
+    {
+      "feature": "sensor_8",
+      "value": 2388.200000004768,
+      "contribution": 0.0002069943212988152
+    },
+    {
+      "feature": "sensor_13_mean8",
+      "value": 2388.195000004172,
+      "contribution": 0.00019052414108724298
+    },
+    {
+      "feature": "sensor_11_std8",
+      "value": 0.11556538079707027,
+      "contribution": 0.0001882135970003251
+    },
+    {
+      "feature": "sensor_3_std8",
+      "value": 3.987976350824861,
+      "contribution": -0.0001862233504366582
+    },
+    {
+      "feature": "sensor_17",
+      "value": 397.0,
+      "contribution": 0.00018294936374644593
+    },
+    {
+      "feature": "sensor_12_std8",
+      "value": 0.30279648943455323,
+      "contribution": -0.00017303903030101465
+    },
+    {
+      "feature": "sensor_7_std8",
+      "value": 0.41719942084594247,
+      "contribution": 0.00015528690370314902
+    },
+    {
+      "feature": "sensor_3_rate",
+      "value": -1.7499999505281614,
+      "contribution": 0.00011958363981524645
+    },
+    {
+      "feature": "sensor_2_lag1",
+      "value": 643.3599999666213,
+      "contribution": 7.139597046435389e-05
+    },
+    {
+      "feature": "sensor_8_std8",
+      "value": 0.036645015593678984,
+      "contribution": 5.596161823356388e-05
+    },
+    {
+      "feature": "sensor_7_rate",
+      "value": 0.3400000083446103,
+      "contribution": -4.8934793901041725e-05
+    },
+    {
+      "feature": "sensor_9_rate",
+      "value": 0.10999999924686726,
+      "contribution": -2.237655267970093e-05
+    },
+    {
+      "feature": "sensor_8_rate",
+      "value": 0.0,
+      "contribution": -1.1072428267132532e-05
+    },
+    {
+      "feature": "sensor_13_lag1",
+      "value": 2388.239999996423,
+      "contribution": -4.121740962978214e-06
+    },
+    {
+      "feature": "sensor_6_mean8",
+      "value": 21.61,
+      "contribution": 0.0
+    },
+    {
+      "feature": "sensor_6_lag1",
+      "value": 21.61,
+      "contribution": 0.0
+    },
+    {
+      "feature": "sensor_6_rate",
+      "value": 0.0,
+      "contribution": 0.0
+    },
+    {
+      "feature": "sensor_6_std8",
+      "value": 0.0,
+      "contribution": 0.0
+    },
+    {
+      "feature": "sensor_6",
+      "value": 21.61,
+      "contribution": 0.0
+    }
+  ],
+  "calibrated_probability": 0.9986680011193291,
+  "insight": "The eight-reading average of sensor 21 and the eight-reading average of sensor 11 increased the model score relative to its reference. Recent variability in sensor 15 and the eight-reading average of sensor 14 reduced the model score."
+}
