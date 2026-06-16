@@ -4,7 +4,11 @@ UrbanPulse uses sensor histories to estimate when equipment may fail and to flag
 
 [Held-out results](#measured-results) · [Model selection and calibration](docs/SUPERVISED_MODELS.md) · [Run locally](#run-the-application)
 
+## Demo preview
+
 ![Fleet overview with held-out engine estimates and interactive turbofan schematic](docs/overview.png)
+
+FD001 fleet overview with engine health estimates, sensor history and the maintenance queue. [Desktop and mobile gallery](docs/screenshots.md).
 
 ## Measured results
 
