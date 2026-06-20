@@ -1,5 +1,7 @@
 # UrbanPulse AI
 
+[2027 roadmap](ROADMAP.md)
+
 UrbanPulse uses sensor histories to estimate when equipment may fail and to flag readings that look ordinary in isolation but unusual together. A FastAPI service runs the fitted models on CPU. In the React dashboard, select an engine to inspect its sensor history, estimated failure risk and SHAP explanation.
 
 [Held-out results](#measured-results) · [Model selection and calibration](docs/SUPERVISED_MODELS.md) · [Run locally](#run-the-application)
