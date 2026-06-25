@@ -66,6 +66,16 @@ pump-a,2026-01-01T08:05:00Z,59.4,1.89,36.1
 
 The API retains each upload separately from the bundled benchmarks. Prefer independent equipment IDs for separate operating lives. For irregular sampling, forecasts use observation-step horizons. Sensor cleaning and target construction are documented in the data and model guides.
 
+## Export an inspection queue
+
+Save the `GET /equipment` response as `fleet.json`, then use the standard-library script to rank the scored engines into a limited number of inspection slots.
+
+```sh
+python3 scripts/inspection_queue.py fleet.json inspection.csv --capacity 10
+```
+
+The CSV includes the model version and excludes engines without a failure probability. Equal scores are ordered by engine ID.
+
 ## Reproduce the analysis
 
 Install the development requirements for tests, plots and notebooks. For macOS CLI training or testing with the bundled OpenMP runtime, export its library directory first.
