@@ -1,0 +1,167 @@
+{
+  "dataset": "demo",
+  "fit": {
+    "reference_rows": 1536,
+    "calibration_rows": 576,
+    "reference_units": 8,
+    "calibration_units": 3,
+    "strategy": "explicit healthy-reference / calibration units",
+    "sensors": [
+      "temperature_c",
+      "vibration_mm_s",
+      "power_kw",
+      "pressure_bar"
+    ],
+    "quantile": 0.99,
+    "methods": [
+      "Collective",
+      "Z-score",
+      "Contextual change",
+      "Isolation Forest",
+      "Local Outlier Factor",
+      "One-Class SVM",
+      "PCA",
+      "Autoencoder",
+      "LSTM autoencoder"
+    ],
+    "thresholds": {
+      "Collective": 2.609695565978633,
+      "Z-score": 3.0,
+      "Contextual change": 0.4926115575376616,
+      "Isolation Forest": 0.6286298145301822,
+      "Local Outlier Factor": 1.4136982018167945,
+      "One-Class SVM": 0.10506943283520757,
+      "PCA": 0.013065988345884466,
+      "Autoencoder": 0.281593918800354,
+      "LSTM autoencoder": 0.5963575839996338
+    },
+    "seconds": 1.391
+  },
+  "evaluation": {
+    "observations": 768,
+    "units": 4,
+    "positive_observations": 177,
+    "positive_observations_inside_single_channel_limits": 177,
+    "reference": "end of injected interval (inspection marker)",
+    "target": "joint-dependence intervention interval",
+    "methods": {
+      "Collective": {
+        "point_recall": 1.0,
+        "false_alarm_rate": 0.02030456852791878,
+        "event_recall": 1.0,
+        "events": 3,
+        "detected_events": 3,
+        "mean_detection_delay_cycles": 0.0,
+        "mean_warning_lead_cycles": 58.0,
+        "tp": 177,
+        "tn": 579,
+        "fp": 12,
+        "fn": 0
+      },
+      "Z-score": {
+        "point_recall": 0.0,
+        "false_alarm_rate": 0.0,
+        "event_recall": 0.0,
+        "events": 3,
+        "detected_events": 0,
+        "mean_detection_delay_cycles": null,
+        "mean_warning_lead_cycles": null,
+        "tp": 0,
+        "tn": 591,
+        "fp": 0,
+        "fn": 177
+      },
+      "Contextual change": {
+        "point_recall": 0.022598870056497175,
+        "false_alarm_rate": 0.011844331641285956,
+        "event_recall": 1.0,
+        "events": 3,
+        "detected_events": 3,
+        "mean_detection_delay_cycles": 0.0,
+        "mean_warning_lead_cycles": 58.0,
+        "tp": 4,
+        "tn": 584,
+        "fp": 7,
+        "fn": 173
+      },
+      "Isolation Forest": {
+        "point_recall": 0.07909604519774012,
+        "false_alarm_rate": 0.001692047377326565,
+        "event_recall": 1.0,
+        "events": 3,
+        "detected_events": 3,
+        "mean_detection_delay_cycles": 27.333333333333332,
+        "mean_warning_lead_cycles": 30.666666666666668,
+        "tp": 14,
+        "tn": 590,
+        "fp": 1,
+        "fn": 163
+      },
+      "Local Outlier Factor": {
+        "point_recall": 0.9096045197740112,
+        "false_alarm_rate": 0.011844331641285956,
+        "event_recall": 1.0,
+        "events": 3,
+        "detected_events": 3,
+        "mean_detection_delay_cycles": 0.0,
+        "mean_warning_lead_cycles": 58.0,
+        "tp": 161,
+        "tn": 584,
+        "fp": 7,
+        "fn": 16
+      },
+      "One-Class SVM": {
+        "point_recall": 0.9096045197740112,
+        "false_alarm_rate": 0.015228426395939087,
+        "event_recall": 1.0,
+        "events": 3,
+        "detected_events": 3,
+        "mean_detection_delay_cycles": 0.0,
+        "mean_warning_lead_cycles": 58.0,
+        "tp": 161,
+        "tn": 582,
+        "fp": 9,
+        "fn": 16
+      },
+      "PCA": {
+        "point_recall": 0.9209039548022598,
+        "false_alarm_rate": 0.01015228426395939,
+        "event_recall": 1.0,
+        "events": 3,
+        "detected_events": 3,
+        "mean_detection_delay_cycles": 0.0,
+        "mean_warning_lead_cycles": 58.0,
+        "tp": 163,
+        "tn": 585,
+        "fp": 6,
+        "fn": 14
+      },
+      "Autoencoder": {
+        "point_recall": 0.615819209039548,
+        "false_alarm_rate": 0.001692047377326565,
+        "event_recall": 1.0,
+        "events": 3,
+        "detected_events": 3,
+        "mean_detection_delay_cycles": 0.0,
+        "mean_warning_lead_cycles": 58.0,
+        "tp": 109,
+        "tn": 590,
+        "fp": 1,
+        "fn": 68
+      },
+      "LSTM autoencoder": {
+        "point_recall": 0.5480225988700564,
+        "false_alarm_rate": 0.018612521150592216,
+        "event_recall": 1.0,
+        "events": 3,
+        "detected_events": 3,
+        "mean_detection_delay_cycles": 5.666666666666667,
+        "mean_warning_lead_cycles": 52.333333333333336,
+        "tp": 97,
+        "tn": 580,
+        "fp": 11,
+        "fn": 80
+      }
+    }
+  }
+}
